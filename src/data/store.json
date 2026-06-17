@@ -1,0 +1,24 @@
+{
+  "oauth": {
+    "accessToken": null,
+    "refreshToken": null,
+    "expiresAt": null,
+    "tokenType": "Bearer",
+    "scope": null,
+    "connectedAt": null,
+    "accountId": null
+  },
+  "sync": {
+    "lastSyncAt": null,
+    "collections": {},
+    "webhookEvents": []
+  },
+  "data": {
+    "pipelines": [],
+    "stagesByPipeline": {},
+    "deals": [],
+    "organizations": [],
+    "activities": [],
+    "lostReasons": []
+  }
+}
