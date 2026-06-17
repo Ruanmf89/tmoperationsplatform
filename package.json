@@ -1,0 +1,19 @@
+{
+  "name": "tm-rdcrm-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend da Plataforma Operacional do TM com integração ao RD Station CRM",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0"
+  }
+}
